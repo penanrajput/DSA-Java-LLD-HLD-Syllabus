@@ -12,10 +12,10 @@ Curated roadmap for:
 
 | #  | Topic               | Subtopic                          | Theory | Practice | Interview |
 | -- | ------------------- | --------------------------------- | ------ | -------- | --------- |
-| 1  | Arrays & Strings    | Sliding Window                    | ⬜      | ⬜        | ⬜         |
-| 2  | Arrays & Strings    | Two Pointers → Same Direction     | ⬜      | ⬜        | ⬜         |
-| 3  | Arrays & Strings    | Two Pointers → Opposite Direction | ⬜      | ⬜        | ⬜         |
-| 4  | Arrays & Strings    | Fast & Slow Pointers              | ⬜      | ⬜        | ⬜         |
+| 1  | Arrays & Strings    | Sliding Window                    | ✅      | ✅        | ⬜         |
+| 2  | Arrays & Strings    | Two Pointers → Same Direction     | ✅      | ✅        | ⬜         |
+| 3  | Arrays & Strings    | Two Pointers → Opposite Direction | ✅      | ✅        | ⬜         |
+| 4  | Arrays & Strings    | Fast & Slow Pointers              | ✅      | ✅        | ⬜         |
 | 5  | Arrays & Strings    | Subsets                           | ⬜      | ⬜        | ⬜         |
 | 6  | Lists & Intervals   | Merge Intervals                   | ⬜      | ⬜        | ⬜         |
 | 7  | Searching           | Modified Binary Search            | ⬜      | ⬜        | ⬜         |
