@@ -329,3 +329,239 @@ This repository serves as a complete preparation roadmap for:
 * Software Engineering Growth
 
 
+
+# 5️⃣ Core Java Deep Dive (Interview-Oriented)
+
+| #  | Topic Category    | Topic                            | Asked In Experience |
+| -- | ----------------- | -------------------------------- | ------------------- |
+| 1  | Java Fundamentals | JVM vs JRE vs JDK                | 0–3 YOE             |
+| 2  | Java Fundamentals | Pass By Value                    | 0–3 YOE             |
+| 3  | Java Fundamentals | == vs equals()                   | 0–3 YOE             |
+| 4  | Java Fundamentals | hashCode() Contract              | 1–5 YOE             |
+| 5  | Java Fundamentals | Immutable Class                  | 1–5 YOE             |
+| 6  | Java Fundamentals | String Pool                      | 1–5 YOE             |
+| 7  | Java Fundamentals | final / finally / finalize       | 0–3 YOE             |
+| 8  | OOP Internals     | Composition vs Inheritance       | 1–5 YOE             |
+| 9  | OOP Internals     | Deep Copy vs Shallow Copy        | 1–5 YOE             |
+| 10 | Collections       | ArrayList Internals              | 1–5 YOE             |
+| 11 | Collections       | HashMap Internals                | 2–8 YOE             |
+| 12 | Collections       | ConcurrentHashMap Internals      | 3–8 YOE             |
+| 13 | Collections       | CopyOnWriteArrayList             | 3–8 YOE             |
+| 14 | Collections       | Fail Fast vs Fail Safe           | 2–6 YOE             |
+| 15 | Collections       | Comparable vs Comparator         | 0–3 YOE             |
+| 16 | Concurrency       | Thread Lifecycle                 | 0–3 YOE             |
+| 17 | Concurrency       | Runnable vs Callable             | 1–5 YOE             |
+| 18 | Concurrency       | synchronized Keyword             | 1–5 YOE             |
+| 19 | Concurrency       | volatile Keyword                 | 2–8 YOE             |
+| 20 | Concurrency       | Atomic Variables                 | 2–8 YOE             |
+| 21 | Concurrency       | Race Condition                   | 1–5 YOE             |
+| 22 | Concurrency       | Deadlock                         | 2–8 YOE             |
+| 23 | Concurrency       | Livelock & Starvation            | 3–8 YOE             |
+| 24 | Concurrency       | wait() vs sleep()                | 1–5 YOE             |
+| 25 | Concurrency       | notify() vs notifyAll()          | 2–6 YOE             |
+| 26 | Concurrency       | ReentrantLock                    | 2–8 YOE             |
+| 27 | Concurrency       | ReadWriteLock                    | 3–8 YOE             |
+| 28 | Concurrency       | Semaphore                        | 3–8 YOE             |
+| 29 | Concurrency       | CountDownLatch                   | 3–8 YOE             |
+| 30 | Concurrency       | CyclicBarrier                    | 3–8 YOE             |
+| 31 | Concurrency       | CompletableFuture                | 3–8 YOE             |
+| 32 | Concurrency       | ExecutorService                  | 2–8 YOE             |
+| 33 | Concurrency       | Thread Pool Internals            | 3–8 YOE             |
+| 34 | Concurrency       | ForkJoinPool                     | 4–8 YOE             |
+| 35 | JVM               | Heap vs Stack Memory             | 1–5 YOE             |
+| 36 | JVM               | Memory Leaks                     | 3–8 YOE             |
+| 37 | JVM               | Garbage Collection               | 2–8 YOE             |
+| 38 | JVM               | G1GC / ZGC                       | 4–10 YOE            |
+| 39 | JVM               | ClassLoader                      | 2–8 YOE             |
+| 40 | JVM               | Java Memory Model (JMM)          | 3–10 YOE            |
+| 41 | JVM               | Escape Analysis                  | 5–10 YOE            |
+| 42 | Java 8+           | Streams Internals                | 2–6 YOE             |
+| 43 | Java 8+           | Functional Interfaces            | 1–5 YOE             |
+| 44 | Java 8+           | Optional Best Practices          | 1–5 YOE             |
+| 45 | Java 8+           | Parallel Streams                 | 3–8 YOE             |
+| 46 | Performance       | Object Pooling                   | 4–8 YOE             |
+| 47 | Performance       | Serialization vs Externalization | 2–6 YOE             |
+| 48 | Performance       | Reflection API                   | 2–8 YOE             |
+| 49 | Performance       | Java NIO                         | 3–8 YOE             |
+| 50 | Performance       | Reactive Programming Basics      | 4–10 YOE            |
+
+---
+
+# 6️⃣ Spring Boot & Enterprise Backend Development
+
+| #  | Category        | Topic                             | Asked In Experience |
+| -- | --------------- | --------------------------------- | ------------------- |
+| 1  | Spring Core     | IOC Container                     | 1–5 YOE             |
+| 2  | Spring Core     | Dependency Injection              | 1–5 YOE             |
+| 3  | Spring Core     | Bean Lifecycle                    | 2–6 YOE             |
+| 4  | Spring Core     | Bean Scopes                       | 1–5 YOE             |
+| 5  | Spring Core     | @Component vs @Bean               | 1–5 YOE             |
+| 6  | Spring Core     | Constructor vs Field Injection    | 2–6 YOE             |
+| 7  | Spring Core     | Circular Dependency               | 3–8 YOE             |
+| 8  | Spring Core     | Spring AOP                        | 3–8 YOE             |
+| 9  | Spring Boot     | Auto Configuration                | 2–8 YOE             |
+| 10 | Spring Boot     | Spring Boot Starters              | 1–5 YOE             |
+| 11 | Spring Boot     | application.yml Internals         | 1–5 YOE             |
+| 12 | Spring Boot     | Profiles & Environment Config     | 2–6 YOE             |
+| 13 | Spring Boot     | ConfigurationProperties           | 2–6 YOE             |
+| 14 | Spring MVC      | DispatcherServlet Flow            | 2–8 YOE             |
+| 15 | Spring MVC      | Filters vs Interceptors           | 2–8 YOE             |
+| 16 | Spring MVC      | Exception Handling                | 1–5 YOE             |
+| 17 | Spring MVC      | REST API Best Practices           | 1–5 YOE             |
+| 18 | Spring MVC      | Validation                        | 1–5 YOE             |
+| 19 | Spring Data JPA | Hibernate Lifecycle               | 2–8 YOE             |
+| 20 | Spring Data JPA | First Level Cache                 | 2–8 YOE             |
+| 21 | Spring Data JPA | Second Level Cache                | 3–8 YOE             |
+| 22 | Spring Data JPA | Lazy vs Eager Loading             | 2–8 YOE             |
+| 23 | Spring Data JPA | N+1 Problem                       | 3–8 YOE             |
+| 24 | Spring Data JPA | Cascade Types                     | 2–6 YOE             |
+| 25 | Spring Data JPA | Transactions Internals            | 3–8 YOE             |
+| 26 | Spring Data JPA | @Transactional Deep Dive          | 3–10 YOE            |
+| 27 | Spring Data JPA | Isolation Levels                  | 3–10 YOE            |
+| 28 | Spring Data JPA | Optimistic vs Pessimistic Locking | 3–10 YOE            |
+| 29 | Security        | Spring Security Architecture      | 3–8 YOE             |
+| 30 | Security        | JWT Authentication                | 2–8 YOE             |
+| 31 | Security        | OAuth2                            | 3–10 YOE            |
+| 32 | Security        | Role-Based Authorization          | 2–8 YOE             |
+| 33 | Microservices   | Eureka                            | 2–8 YOE             |
+| 34 | Microservices   | API Gateway                       | 2–8 YOE             |
+| 35 | Microservices   | Feign Client                      | 2–8 YOE             |
+| 36 | Microservices   | Circuit Breaker                   | 3–8 YOE             |
+| 37 | Microservices   | Distributed Tracing               | 4–10 YOE            |
+| 38 | Messaging       | Kafka with Spring Boot            | 3–10 YOE            |
+| 39 | Messaging       | Event Driven Architecture         | 3–10 YOE            |
+| 40 | Caching         | Redis Caching                     | 2–8 YOE             |
+| 41 | Caching         | Cache Eviction Strategies         | 3–8 YOE             |
+| 42 | Observability   | Actuator                          | 2–6 YOE             |
+| 43 | Observability   | Micrometer                        | 3–8 YOE             |
+| 44 | Observability   | Distributed Logging               | 3–8 YOE             |
+| 45 | Testing         | Unit Testing                      | 1–5 YOE             |
+| 46 | Testing         | Integration Testing               | 2–8 YOE             |
+| 47 | Testing         | TestContainers                    | 3–8 YOE             |
+| 48 | Performance     | Connection Pooling                | 2–8 YOE             |
+| 49 | Performance     | HikariCP Tuning                   | 3–10 YOE            |
+| 50 | Performance     | Async Processing                  | 3–8 YOE             |
+| 51 | Deployment      | Dockerizing Spring Boot Apps      | 2–8 YOE             |
+| 52 | Deployment      | Kubernetes Deployment             | 3–10 YOE            |
+| 53 | Deployment      | CI/CD Pipelines                   | 3–10 YOE            |
+| 54 | Production      | Graceful Shutdown                 | 3–10 YOE            |
+| 55 | Production      | Idempotency                       | 4–10 YOE            |
+| 56 | Production      | Distributed Locks                 | 4–10 YOE            |
+| 57 | Production      | Saga Pattern                      | 5–10 YOE            |
+| 58 | Production      | Outbox Pattern                    | 5–10 YOE            |
+| 59 | Production      | API Rate Limiting                 | 3–10 YOE            |
+| 60 | Production      | Blue-Green Deployment             | 5–10 YOE            |
+
+---
+
+# 7️⃣ Production Debugging & Real-World Engineering
+
+| #  | Topic                           | Asked In Experience |
+| -- | ------------------------------- | ------------------- |
+| 1  | High CPU Debugging              | 3–10 YOE            |
+| 2  | Memory Leak Investigation       | 3–10 YOE            |
+| 3  | Thread Dump Analysis            | 3–10 YOE            |
+| 4  | Heap Dump Analysis              | 3–10 YOE            |
+| 5  | Slow SQL Debugging              | 2–8 YOE             |
+| 6  | Kafka Lag Debugging             | 4–10 YOE            |
+| 7  | Deadlock Detection              | 3–10 YOE            |
+| 8  | GC Pause Analysis               | 4–10 YOE            |
+| 9  | Production Incident Handling    | 4–10 YOE            |
+| 10 | RCA Writing                     | 4–10 YOE            |
+| 11 | API Timeout Investigation       | 3–10 YOE            |
+| 12 | Connection Pool Exhaustion      | 3–10 YOE            |
+| 13 | Thread Starvation               | 3–10 YOE            |
+| 14 | Memory Optimization             | 4–10 YOE            |
+| 15 | JVM Tuning                      | 4–10 YOE            |
+| 16 | Log Correlation & Tracing       | 3–10 YOE            |
+| 17 | Kubernetes Pod CrashLoopBackOff | 4–10 YOE            |
+| 18 | Distributed System Failures     | 5–10 YOE            |
+| 19 | Redis Cache Debugging           | 3–10 YOE            |
+| 20 | Database Lock Contention        | 3–10 YOE            |
+
+
+
+# 8️⃣ Docker, Kubernetes & DevOps Engineering
+
+| #  | Category                | Topic                           | Asked In Experience |
+| -- | ----------------------- | ------------------------------- | ------------------- |
+| 1  | Docker Fundamentals     | What is Docker                  | 0–3 YOE             |
+| 2  | Docker Fundamentals     | Containers vs Virtual Machines  | 0–3 YOE             |
+| 3  | Docker Fundamentals     | Docker Architecture             | 1–5 YOE             |
+| 4  | Docker Fundamentals     | Docker Images vs Containers     | 0–3 YOE             |
+| 5  | Docker Fundamentals     | Docker Layers & Caching         | 2–6 YOE             |
+| 6  | Docker Fundamentals     | Dockerfile Deep Dive            | 1–5 YOE             |
+| 7  | Docker Fundamentals     | Multi-Stage Builds              | 2–6 YOE             |
+| 8  | Docker Fundamentals     | Docker Volumes                  | 1–5 YOE             |
+| 9  | Docker Fundamentals     | Bind Mounts vs Volumes          | 2–6 YOE             |
+| 10 | Docker Fundamentals     | Docker Networking               | 2–6 YOE             |
+| 11 | Docker Fundamentals     | Bridge Network                  | 1–5 YOE             |
+| 12 | Docker Fundamentals     | Host Network                    | 2–6 YOE             |
+| 13 | Docker Fundamentals     | Overlay Network                 | 3–8 YOE             |
+| 14 | Docker Fundamentals     | Docker Compose                  | 1–5 YOE             |
+| 15 | Docker Fundamentals     | Environment Variables in Docker | 1–5 YOE             |
+| 16 | Docker Fundamentals     | ENTRYPOINT vs CMD               | 2–6 YOE             |
+| 17 | Docker Fundamentals     | EXPOSE vs Publish Ports         | 1–5 YOE             |
+| 18 | Docker Fundamentals     | Health Checks                   | 2–6 YOE             |
+| 19 | Docker Registry         | Docker Hub                      | 1–5 YOE             |
+| 20 | Docker Registry         | Private Docker Registry         | 3–8 YOE             |
+| 21 | Docker Security         | Image Vulnerabilities           | 3–8 YOE             |
+| 22 | Docker Security         | Non-Root Containers             | 3–8 YOE             |
+| 23 | Docker Security         | Secrets Management              | 3–8 YOE             |
+| 24 | Docker Performance      | Optimizing Docker Images        | 2–8 YOE             |
+| 25 | Docker Performance      | Container Resource Limits       | 2–8 YOE             |
+| 26 | Kubernetes Fundamentals | What is Kubernetes              | 1–5 YOE             |
+| 27 | Kubernetes Fundamentals | Kubernetes Architecture         | 2–8 YOE             |
+| 28 | Kubernetes Fundamentals | Master Node vs Worker Node      | 2–8 YOE             |
+| 29 | Kubernetes Fundamentals | Pods                            | 1–5 YOE             |
+| 30 | Kubernetes Fundamentals | ReplicaSets                     | 2–6 YOE             |
+| 31 | Kubernetes Fundamentals | Deployments                     | 1–5 YOE             |
+| 32 | Kubernetes Fundamentals | StatefulSets                    | 3–8 YOE             |
+| 33 | Kubernetes Fundamentals | DaemonSets                      | 3–8 YOE             |
+| 34 | Kubernetes Fundamentals | Jobs & CronJobs                 | 2–6 YOE             |
+| 35 | Kubernetes Networking   | Services                        | 1–5 YOE             |
+| 36 | Kubernetes Networking   | ClusterIP                       | 1–5 YOE             |
+| 37 | Kubernetes Networking   | NodePort                        | 1–5 YOE             |
+| 38 | Kubernetes Networking   | LoadBalancer Service            | 2–8 YOE             |
+| 39 | Kubernetes Networking   | Ingress                         | 3–8 YOE             |
+| 40 | Kubernetes Networking   | Ingress Controller              | 3–8 YOE             |
+| 41 | Kubernetes Networking   | Service Discovery               | 2–8 YOE             |
+| 42 | Kubernetes Storage      | Persistent Volumes              | 2–8 YOE             |
+| 43 | Kubernetes Storage      | Persistent Volume Claims        | 2–8 YOE             |
+| 44 | Kubernetes Storage      | Storage Classes                 | 3–8 YOE             |
+| 45 | Kubernetes Config       | ConfigMaps                      | 2–6 YOE             |
+| 46 | Kubernetes Config       | Secrets                         | 2–6 YOE             |
+| 47 | Kubernetes Config       | Environment Variables           | 1–5 YOE             |
+| 48 | Kubernetes Scaling      | Horizontal Pod Autoscaler (HPA) | 3–8 YOE             |
+| 49 | Kubernetes Scaling      | Vertical Pod Autoscaler (VPA)   | 4–10 YOE            |
+| 50 | Kubernetes Scaling      | Cluster Autoscaler              | 4–10 YOE            |
+| 51 | Kubernetes Reliability  | Liveness Probes                 | 2–6 YOE             |
+| 52 | Kubernetes Reliability  | Readiness Probes                | 2–6 YOE             |
+| 53 | Kubernetes Reliability  | Startup Probes                  | 3–8 YOE             |
+| 54 | Kubernetes Reliability  | Rolling Updates                 | 2–8 YOE             |
+| 55 | Kubernetes Reliability  | Rollbacks                       | 2–8 YOE             |
+| 56 | Kubernetes Security     | RBAC                            | 3–8 YOE             |
+| 57 | Kubernetes Security     | Network Policies                | 4–10 YOE            |
+| 58 | Kubernetes Security     | Pod Security                    | 4–10 YOE            |
+| 59 | Kubernetes Monitoring   | Prometheus with Kubernetes      | 3–10 YOE            |
+| 60 | Kubernetes Monitoring   | Grafana Dashboards              | 3–10 YOE            |
+| 61 | Kubernetes Monitoring   | Logging with EFK/ELK            | 3–10 YOE            |
+| 62 | Kubernetes Monitoring   | Distributed Tracing             | 4–10 YOE            |
+| 63 | Kubernetes Debugging    | kubectl Debugging Commands      | 2–8 YOE             |
+| 64 | Kubernetes Debugging    | CrashLoopBackOff                | 3–10 YOE            |
+| 65 | Kubernetes Debugging    | OOMKilled Errors                | 3–10 YOE            |
+| 66 | Kubernetes Debugging    | Pending Pods Investigation      | 3–10 YOE            |
+| 67 | Kubernetes Debugging    | DNS Resolution Issues           | 4–10 YOE            |
+| 68 | CI/CD                   | Jenkins Pipelines               | 2–8 YOE             |
+| 69 | CI/CD                   | GitHub Actions                  | 2–8 YOE             |
+| 70 | CI/CD                   | GitLab CI/CD                    | 2–8 YOE             |
+| 71 | CI/CD                   | ArgoCD                          | 4–10 YOE            |
+| 72 | CI/CD                   | Blue-Green Deployment           | 4–10 YOE            |
+| 73 | CI/CD                   | Canary Deployment               | 4–10 YOE            |
+| 74 | Infrastructure as Code  | Terraform Basics                | 3–8 YOE             |
+| 75 | Infrastructure as Code  | Terraform State Management      | 4–10 YOE            |
+| 76 | Infrastructure as Code  | Helm Charts                     | 3–10 YOE            |
+| 77 | Cloud Native            | Sidecar Pattern                 | 4–10 YOE            |
+| 78 | Cloud Native            | Service Mesh                    | 5–10 YOE            |
+| 79 | Cloud Native            | Istio Basics                    | 5–10 YOE            |
+| 80 | Cloud Native            | Envoy Proxy                     | 5–10 YOE            |
